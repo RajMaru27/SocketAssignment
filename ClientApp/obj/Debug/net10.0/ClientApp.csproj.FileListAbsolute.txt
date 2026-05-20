@@ -1,0 +1,14 @@
+D:\Socket Assignment\SocketAssignment\ClientApp\bin\Debug\net10.0\ClientApp.exe
+D:\Socket Assignment\SocketAssignment\ClientApp\bin\Debug\net10.0\ClientApp.deps.json
+D:\Socket Assignment\SocketAssignment\ClientApp\bin\Debug\net10.0\ClientApp.runtimeconfig.json
+D:\Socket Assignment\SocketAssignment\ClientApp\bin\Debug\net10.0\ClientApp.dll
+D:\Socket Assignment\SocketAssignment\ClientApp\bin\Debug\net10.0\ClientApp.pdb
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.AssemblyInfoInputs.cache
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.AssemblyInfo.cs
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.csproj.CoreCompileInputs.cache
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.dll
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\refint\ClientApp.dll
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.pdb
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ClientApp.genruntimeconfig.cache
+D:\Socket Assignment\SocketAssignment\ClientApp\obj\Debug\net10.0\ref\ClientApp.dll
